@@ -1,0 +1,20 @@
+{
+  "marca": "SamurAI",
+  "cuenta": "samurai.latam",
+  "ig_user_id": "",
+  "api_version": "v25.0",
+  "posteos_a_analizar": 30,
+  "posteos_por_semana": 5,
+  "formatos": ["reel", "carrusel", "historia"],
+  "temas": {
+    "Analytics": "#6EDC9A",
+    "Boost": "#F5CE4A",
+    "Chat": "#B9A6FF",
+    "Ops": "#6CC3FA",
+    "Rival": "#F7965A",
+    "Marca": "#3D3A8A"
+  },
+  "dia_del_plan": "domingo",
+  "modelo": "claude-sonnet-5-5",
+  "zona_horaria": "America/Argentina/Buenos_Aires"
+}

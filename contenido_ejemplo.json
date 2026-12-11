@@ -1,0 +1,159 @@
+{
+  "plan": {
+    "inicio": "2026-12-11",
+    "generado": "2026-12-11",
+    "semana": [
+      {
+        "fecha": "2026-12-11",
+        "dia": "viernes",
+        "hora": "12:30",
+        "formato": "reel",
+        "tema": "Analytics",
+        "titulo": "Facturar no es ganar",
+        "objetivo": "alcance",
+        "gancho": "Texto sobre el video, palabra por palabra: «Facturás bien. ¿Y cuánto te queda?»",
+        "desarrollo": [
+          "0-3 s · Seller frente a la notebook con sus ventas de Mercado Libre. Texto: Facturar no es ganar.",
+          "3-7 s · Texto: Un importador de marca propia sumó Flex, devoluciones e IIBB a cada venta.",
+          "7-11 s · Texto grande: 35 de 400 publicaciones perdían plata. (resaltado en «perdían plata»)",
+          "11-15 s · Grabación de pantalla de Samu Analytics con la rentabilidad por publicación (datos de ejemplo o anonimizados).",
+          "15-19 s · Placa final: SamurAI te avisa. Vos decidís. CTA: Agendá una demo de 30 minutos con un fundador."
+        ],
+        "caption": "Facturar bien no significa ganar.\n\nUn importador de marca propia sumó a cada venta lo que su planilla no veía: Flex, devoluciones e IIBB. Resultado: 35 de sus 400 publicaciones perdían plata.\n\nSamu Analytics te muestra cuánto te queda de verdad en cada venta, con tu costo adentro.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.",
+        "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#ecommerce", "#rentabilidad", "#SamurAI"],
+        "visual": "Gráficos sobre el video, palabra por palabra con leve zoom (4 a 7 s por placa). Texto blanco sobre video oscuro. Un solo resaltado Lila #B4B0E8 detrás de «perdían plata». Chip «SAMU ANALYTICS» en #6EDC9A. Placa final en Índigo Tinta #3D3A8A con el logo y el CTA.",
+        "por_que": "Los reels son el formato que más alcance trae, y un caso con números reales demuestra en vez de prometer."
+      },
+      {
+        "fecha": "2026-12-14",
+        "dia": "lunes",
+        "hora": "12:30",
+        "formato": "carrusel",
+        "tema": "Marca",
+        "titulo": "Nació de una cuenta que se enteraba tarde",
+        "objetivo": "comunidad",
+        "gancho": "Portada: Nació de una cuenta que se enteraba tarde.",
+        "desarrollo": [
+          "Slide 1 · Nació de una cuenta que se enteraba tarde. (sello Partner Gold arriba a la derecha)",
+          "Slide 2 · Agustín lo vio en el negocio familiar: una cuenta que facturaba bien, pero siempre se enteraba tarde.",
+          "Slide 3 · Dylan venía de escalar ventas enterprise.",
+          "Slide 4 · En 2025 fundaron SamurAI. Hace 5 años que estamos adentro de Mercado Libre.",
+          "Slide 5 · Por eso no hablamos de IA mágica. Hablamos de margen, stock y reputación.",
+          "Slide 6 · Hoy: +25 clientes, más de 6 países y más de 10.000 acciones automáticas.",
+          "Slide 7 · La demo la hacés con uno de ellos. 30 minutos. Tocá el link de mi perfil."
+        ],
+        "caption": "No hicimos SamurAI mirando Mercado Libre desde afuera.\n\nAgustín lo vivió en el negocio familiar: una cuenta que facturaba bien, pero siempre se enteraba tarde. Dylan venía de escalar ventas enterprise. En 2025 lo resolvieron juntos.\n\nDe sellers, para sellers.\n\n→ La demo la hacés con uno de ellos. 30 minutos. Link en el perfil.",
+        "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#ecommerce", "#emprendedores", "#SamurAI"],
+        "visual": "Portada en Índigo Tinta #3D3A8A, título en Dela Gothic One blanco con resaltado Lila detrás de «se enteraba tarde». Slides interiores en Papel #F8F8FA con texto Noche #111219. Fotos reales de Agustín y Dylan en las slides 2 y 3 con placa de nombre. Sin degradés ni sombras.",
+        "por_que": "Los carruseles tienen el engagement más alto de la cuenta (cerca del 11%). Mostrar a los fundadores refuerza el CTA: la demo es con ellos."
+      },
+      {
+        "fecha": "2026-12-15",
+        "dia": "martes",
+        "hora": "12:30",
+        "formato": "carrusel",
+        "tema": "Ops",
+        "titulo": "Que el stock en Full no se corte en diciembre",
+        "objetivo": "guardados",
+        "gancho": "Portada: En diciembre el stock se corta justo cuando más vendés.",
+        "desarrollo": [
+          "Slide 1 · En diciembre el stock se corta justo cuando más vendés.",
+          "Slide 2 · El problema: vendés más rápido de lo que reponés, y te enterás cuando la publicación ya está pausada.",
+          "Slide 3 · Mirá la velocidad de venta de los últimos días, no la del mes pasado.",
+          "Slide 4 · Calculá tus días de stock: unidades en Full ÷ ventas por día.",
+          "Slide 5 · Restale lo que tarda tu envío en entrar a Full. Si llega tarde, ya estás sin stock.",
+          "Slide 6 · Tampoco mandes de más: el almacenamiento en Full también cuesta.",
+          "Slide 7 · Así te avisa Samu Ops: «La hidrolavadora se queda sin stock en Full en 6 días.»",
+          "Slide 8 · Agendá una demo de 30 minutos con un fundador. Tocá el link de mi perfil."
+        ],
+        "caption": "Diciembre es cuando más vendés y cuando más duele quedarte sin stock.\n\nGuardá este carrusel: son 4 cuentas simples para saber cuándo reponer en Full, antes de que la publicación se pause.\n\nY si no querés hacer la cuenta todos los días, Samu Ops te avisa antes de que pase.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.",
+        "hashtags": ["#MercadoLibre", "#MercadoLibreFull", "#SellersMercadoLibre", "#stock", "#SamurAI"],
+        "visual": "Fondo Papel #F8F8FA, títulos en Dela Gothic One Noche. La fórmula de la slide 4 en una tarjeta con radio grande y borde Lila #B4B0E8. La slide 7 reproduce la tarjeta de alerta del manual («Así te avisa»). Chip «SAMU OPS» en #6CC3FA. Resaltado Lila solo en «sin stock» de la portada.",
+        "por_que": "El martes es el día con mejor engagement y los carruseles útiles son los que más se guardan. Es justo la época del año en que más importa."
+      },
+      {
+        "fecha": "2026-12-16",
+        "dia": "miércoles",
+        "hora": "13:00",
+        "formato": "reel",
+        "tema": "Chat",
+        "titulo": "De una hora a 5 minutos",
+        "objetivo": "alcance",
+        "gancho": "Notificación en pantalla: «¿Tienen stock en negro?» y un reloj que corre.",
+        "desarrollo": [
+          "0-3 s · Celular con una pregunta nueva de Mercado Libre: «¿Tienen stock en negro?»",
+          "3-6 s · Texto: Antes: una hora para responder.",
+          "6-10 s · Texto grande: Ahora: el 80% de las preguntas, en menos de 5 minutos. (resaltado en «menos de 5 minutos»)",
+          "10-14 s · Grabación de la bandeja de Samu Chat con preventa y posventa en un solo lugar.",
+          "14-18 s · Placa final: Una cadena de retail de hogar ya lo hace. Agendá una demo de 30 minutos con un fundador."
+        ],
+        "caption": "En diciembre, una pregunta sin responder es una venta que se va a otro.\n\nUna cadena de retail de hogar tardaba una hora en contestar. Hoy responde el 80% de las preguntas en menos de 5 minutos.\n\nSamu Chat junta preventa, posventa y reclamos en una sola bandeja. Vos definís cómo se responde.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.",
+        "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#atencionalcliente", "#ecommerce", "#SamurAI"],
+        "visual": "Gráficos sobre el video, palabra por palabra. Texto blanco sobre video oscuro, Tinta #3D3A8A sobre video claro. Resaltado Lila detrás de «menos de 5 minutos». Chip «SAMU CHAT» en #B9A6FF. Placa final en Noche #111219 con CTA.",
+        "por_que": "Mitad de semana al mediodía es una buena franja de alcance, y el caso tiene un antes y un después muy fácil de entender."
+      },
+      {
+        "fecha": "2026-12-17",
+        "dia": "jueves",
+        "hora": "10:00",
+        "formato": "historia",
+        "tema": "Boost",
+        "titulo": "¿Revisás las promociones todos los días?",
+        "objetivo": "comunidad",
+        "gancho": "Fondo Noche: «Pregunta rápida para sellers.»",
+        "desarrollo": [
+          "Pantalla 1 · Pregunta rápida para sellers. (sello Partner Gold arriba a la derecha)",
+          "Pantalla 2 · Sticker de encuesta: ¿Revisás las promociones de Mercado Libre todos los días? Sí / Cuando puedo.",
+          "Pantalla 3 · La Central de Promociones de Samu Boost las revisa todos los días con tus reglas de margen: se postula a las que convienen y te explica por qué descarta las otras.",
+          "Pantalla 4 · Un importador de electro y hogar vendió 11% más en noviembre que en octubre, con 40 promociones.",
+          "Pantalla 5 · Sticker de link: Agendá tu demo."
+        ],
+        "caption": "(Historia: no lleva caption)",
+        "hashtags": [],
+        "visual": "Pantallas en Noche #111219 e Índigo Tinta #3D3A8A, texto blanco. Chip «SAMU BOOST» en #F5CE4A en la pantalla 3. Un solo resaltado: «11% más» con bloque Lila. El CTA siempre abajo.",
+        "por_que": "Las encuestas suben la interacción y le dicen al algoritmo que muestre más tus próximos posteos. Además te dan un dato de tu público."
+      }
+    ]
+  },
+  "diario": {
+    "resumen": "La cuenta suma unos 26 seguidores por semana. Los carruseles son lo que mejor funciona: casi 11% de engagement, contra 6,6% de los reels. Hace más de 7 días que no hay un posteo nuevo, así que conviene volver hoy.",
+    "aprendizajes": [
+      "Los carruseles tienen 10,7% de engagement y unas 49 guardadas por posteo, casi 4 veces más que los reels: la gente los guarda para consultarlos.",
+      "Los reels llegan a más personas (unas 2.300 por reel contra 1.500 de los carruseles): usalos para que te conozcan sellers nuevos.",
+      "Las fotos sueltas rinden poco (3,5% de engagement y menos de 800 de alcance): mejor convertir esos mensajes en carruseles."
+    ],
+    "alerta": "Hace más de 7 días que no hay posteos nuevos. El reel «Facturar no es ganar» está listo para salir hoy a las 12:30.",
+    "ideas": [
+      {
+        "titulo": "ACOS de 14% a 8%",
+        "formato": "reel",
+        "gancho": "«Bajamos el ACOS de 14% a 8% en dos meses. Sin dejar de vender.»",
+        "por_que": "Es el caso con el número más fuerte de Samu Boost y la publicidad en Mercado Ads es un dolor que tiene cualquier seller mediano."
+      },
+      {
+        "titulo": "Cómo encontrar envíos mal cobrados",
+        "formato": "carrusel",
+        "gancho": "Portada: 60 envíos mal cobrados. $450.000 recuperados en un mes.",
+        "por_que": "Mezcla un caso real con algo práctico para guardar, que es lo que mejor funciona en la cuenta."
+      },
+      {
+        "titulo": "Testimonio: de 5 herramientas a 1",
+        "formato": "reel",
+        "gancho": "Placa de nombre de Petenatti Hogar: «Dejamos de pagar un bot de preventa de USD 450 por mes.»",
+        "por_que": "Un cliente real hablando a cámara genera más confianza que cualquier promesa, que es lo que pide el manual."
+      },
+      {
+        "titulo": "Preguntale a Claude por tu cuenta",
+        "formato": "reel",
+        "gancho": "Grabación de pantalla: «¿Qué publicaciones me hicieron perder plata esta semana?» y la respuesta con tus datos.",
+        "por_que": "SamuMCP es un diferencial que casi nadie conoce y se entiende solo con verlo funcionar."
+      },
+      {
+        "titulo": "Checklist de cierre de año para sellers",
+        "formato": "carrusel",
+        "gancho": "Portada: Antes de cerrar el año, mirá estas 5 cosas.",
+        "por_que": "Para publicarlo a fines de diciembre: margen real del año, stock para enero, promociones activas, reputación y publicidad."
+      }
+    ]
+  }
+}
