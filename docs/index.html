@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SamurAI · Panel de Instagram</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dela-gothic-one@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/700.css">
+<style>
+  :root {
+    --tinta: #3D3A8A; --lila: #B4B0E8; --lila-claro: #EFEEF8; --noche: #111219;
+    --papel: #F8F8FA; --blanco: #FFFFFF; --amarillo: #FFD400; --gris: #5d5f6e; --linea: #dcdbee;
+    --titulo: "Dela Gothic One", "Arial Black", sans-serif;
+    --texto: "IBM Plex Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--papel); color: var(--noche); font: 15px/1.55 var(--texto); }
+  .envoltura { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3, .num { font-family: var(--titulo); font-weight: 400; margin: 0; letter-spacing: -.01em; }
+  .resaltado { background: var(--lila); color: var(--noche); padding: 0 .18em; border-radius: 6px; }
+
+  header { background: var(--noche); color: var(--blanco); padding: 36px 0 32px; }
+  header .fila { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+  .logo { font-family: var(--titulo); font-size: 22px; }
+  .logo b { color: var(--lila); font-weight: 400; }
+  header h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.05; margin-top: 14px; }
+  header .meta { text-align: right; color: #b9bac6; font-size: 13px; }
+  header .meta b { color: var(--blanco); font-weight: 500; }
+  .sello { display: inline-block; border: 2px solid var(--amarillo); color: var(--amarillo); border-radius: 999px; padding: 4px 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em; margin-bottom: 10px; }
+  .demo { background: var(--lila-claro); color: var(--tinta); font-weight: 500; padding: 10px 0; font-size: 14px; border-bottom: 1px solid var(--linea); }
+
+  section { padding: 40px 0 8px; }
+  h2 { font-size: 34px; line-height: 1.1; margin-bottom: 18px; }
+  .sub { color: var(--gris); margin: -8px 0 18px; }
+  .etq, .chip { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+  .kpi { background: var(--blanco); border: 3px solid var(--lila-claro); border-radius: 24px; padding: 20px 22px; }
+  .kpi .etq { color: var(--gris); }
+  .kpi .num { font-size: 40px; line-height: 1.2; color: var(--tinta); }
+  .kpi .delta { font-size: 13px; color: var(--gris); }
+  .sube { color: #1d7a4a; font-weight: 700; } .baja { color: #b3261e; font-weight: 700; }
+
+  .informe { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; }
+  .caja { background: var(--blanco); border: 3px solid var(--lila-claro); border-radius: 24px; padding: 24px; }
+  .resumen { font-size: 18px; line-height: 1.5; font-weight: 500; margin-top: 0; }
+  .alerta { margin-top: 16px; border: 3px solid var(--lila); border-radius: 18px; padding: 12px 16px; font-weight: 500; }
+  .alerta::before { content: "ASÍ TE AVISA · "; font-size: 11px; letter-spacing: .12em; font-weight: 700; color: var(--tinta); }
+  ul.aprend { margin: 0; padding: 0; list-style: none; }
+  ul.aprend li { margin-bottom: 12px; padding-left: 32px; position: relative; }
+  ul.aprend li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--lila); color: var(--tinta); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+
+  .hoy { background: var(--tinta); color: var(--blanco); border-radius: 24px; padding: 28px; display: grid; gap: 8px; align-content: start; }
+  .hoy .etq { color: var(--lila); }
+  .hoy .num { font-size: 34px; line-height: 1.15; }
+  .hoy .nada { color: #d6d4f2; }
+  .hoy a { color: var(--blanco); font-weight: 700; margin-top: 8px; background: var(--noche); border-radius: 999px; padding: 10px 18px; text-decoration: none; justify-self: start; }
+
+  .graficos { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+  .graficos .caja h3 { font-size: 18px; margin-bottom: 10px; }
+  svg text { font-family: var(--texto); }
+
+  .semana { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+  .post { background: var(--blanco); border: 3px solid var(--lila-claro); border-radius: 24px; display: flex; flex-direction: column; overflow: hidden; }
+  .post .cab { padding: 18px 20px; }
+  .post .cab .cuando { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; opacity: .85; }
+  .post .cab h3 { font-size: 22px; line-height: 1.2; margin-top: 6px; }
+  .post .cuerpo { padding: 16px 20px 20px; display: grid; gap: 10px; flex: 1; align-content: start; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip { background: var(--lila-claro); color: var(--tinta); padding: 4px 10px; border-radius: 999px; }
+  .gancho { font-weight: 500; }
+  details { border-top: 1px solid var(--linea); padding-top: 10px; }
+  summary { cursor: pointer; font-weight: 700; color: var(--tinta); }
+  .bloque { margin-top: 12px; }
+  .bloque .etq { color: var(--gris); margin-bottom: 4px; }
+  .bloque ol { margin: 0; padding-left: 18px; } .bloque li { margin-bottom: 4px; }
+  .caption { white-space: pre-wrap; background: var(--papel); padding: 12px 14px; border-radius: 14px; }
+  button.copiar { margin-top: 8px; font: 700 12px var(--texto); text-transform: uppercase; letter-spacing: .1em; background: var(--tinta); color: #fff; border: 0; padding: 10px 16px; border-radius: 999px; cursor: pointer; }
+  button.copiar:hover { background: var(--noche); }
+  .hoy-marca { border-color: var(--tinta); }
+
+  .ideas { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .idea { background: var(--blanco); border: 3px solid var(--lila-claro); border-radius: 24px; padding: 20px; }
+  .idea h3 { font-size: 19px; line-height: 1.25; margin: 10px 0 8px; }
+  .idea .por { color: var(--gris); font-size: 14px; margin-top: 8px; }
+
+  .tabla { background: var(--blanco); border: 3px solid var(--lila-claro); border-radius: 24px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--gris); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td a { color: var(--tinta); }
+
+  footer { padding: 40px 0; color: var(--gris); font-size: 13px; }
+  @media (max-width: 820px) { .informe, .graficos { grid-template-columns: 1fr !important; } header .meta { text-align: left; } }
+</style>
+</head>
+<body>
+<script>window.DATOS = {"generado": "11/12/2026 12:29", "hoy": "2026-12-11", "demo": true, "cuenta": "samurai.latam", "marca": "SamurAI", "temas": {"Analytics": "#6EDC9A", "Boost": "#F5CE4A", "Chat": "#B9A6FF", "Ops": "#6CC3FA", "Rival": "#F7965A", "Marca": "#3D3A8A"}, "perfil": {"username": "samurai.latam", "name": "SamurAI", "followers_count": 1075, "follows_count": 204, "media_count": 41}, "kpis": {"seguidores": 1075, "seguidores_7d": 26, "alcance_7d": 8096, "interacciones_7d": 533, "engagement_prom": 7.21, "posteos_7d": 0}, "serie": [{"fecha": "2026-11-11", "seguidores": 981, "alcance": 1643, "interacciones": 98, "vistas": 3121}, {"fecha": "2026-11-12", "seguidores": 984, "alcance": 1883, "interacciones": 145, "vistas": 3577}, {"fecha": "2026-11-13", "seguidores": 990, "alcance": 702, "interacciones": 54, "vistas": 1333}, {"fecha": "2026-11-14", "seguidores": 992, "alcance": 1078, "interacciones": 56, "vistas": 2048}, {"fecha": "2026-11-15", "seguidores": 997, "alcance": 548, "interacciones": 33, "vistas": 1041}, {"fecha": "2026-11-16", "seguidores": 1002, "alcance": 1600, "interacciones": 102, "vistas": 3040}, {"fecha": "2026-11-17", "seguidores": 1003, "alcance": 1586, "interacciones": 109, "vistas": 3013}, {"fecha": "2026-11-18", "seguidores": 1003, "alcance": 2159, "interacciones": 170, "vistas": 4102}, {"fecha": "2026-11-19", "seguidores": 1006, "alcance": 1632, "interacciones": 117, "vistas": 3100}, {"fecha": "2026-11-20", "seguidores": 1006, "alcance": 1569, "interacciones": 86, "vistas": 2981}, {"fecha": "2026-11-21", "seguidores": 1007, "alcance": 476, "interacciones": 32, "vistas": 904}, {"fecha": "2026-11-22", "seguidores": 1010, "alcance": 1084, "interacciones": 58, "vistas": 2059}, {"fecha": "2026-11-23", "seguidores": 1016, "alcance": 1415, "interacciones": 90, "vistas": 2688}, {"fecha": "2026-11-24", "seguidores": 1018, "alcance": 1153, "interacciones": 76, "vistas": 2190}, {"fecha": "2026-11-25", "seguidores": 1018, "alcance": 932, "interacciones": 73, "vistas": 1770}, {"fecha": "2026-11-26", "seguidores": 1023, "alcance": 1070, "interacciones": 77, "vistas": 2033}, {"fecha": "2026-11-27", "seguidores": 1024, "alcance": 1220, "interacciones": 92, "vistas": 2318}, {"fecha": "2026-11-28", "seguidores": 1030, "alcance": 1136, "interacciones": 57, "vistas": 2158}, {"fecha": "2026-11-29", "seguidores": 1031, "alcance": 683, "interacciones": 39, "vistas": 1297}, {"fecha": "2026-11-30", "seguidores": 1035, "alcance": 1091, "interacciones": 72, "vistas": 2072}, {"fecha": "2026-12-01", "seguidores": 1041, "alcance": 1114, "interacciones": 86, "vistas": 2116}, {"fecha": "2026-12-02", "seguidores": 1043, "alcance": 2310, "interacciones": 161, "vistas": 4389}, {"fecha": "2026-12-03", "seguidores": 1049, "alcance": 2320, "interacciones": 145, "vistas": 4408}, {"fecha": "2026-12-04", "seguidores": 1053, "alcance": 856, "interacciones": 46, "vistas": 1626}, {"fecha": "2026-12-05", "seguidores": 1057, "alcance": 469, "interacciones": 29, "vistas": 891}, {"fecha": "2026-12-06", "seguidores": 1058, "alcance": 929, "interacciones": 68, "vistas": 1765}, {"fecha": "2026-12-07", "seguidores": 1059, "alcance": 906, "interacciones": 58, "vistas": 1721}, {"fecha": "2026-12-08", "seguidores": 1064, "alcance": 1097, "interacciones": 56, "vistas": 2084}, {"fecha": "2026-12-09", "seguidores": 1069, "alcance": 1718, "interacciones": 114, "vistas": 3264}, {"fecha": "2026-12-10", "seguidores": 1075, "alcance": 2121, "interacciones": 162, "vistas": 4029}], "por_formato": [{"formato": "carrusel", "posteos": 8, "alcance": 1474, "engagement": 10.72, "guardados": 48.6}, {"formato": "reel", "posteos": 10, "alcance": 2281, "engagement": 6.61, "guardados": 13.2}, {"formato": "foto", "posteos": 6, "alcance": 768, "engagement": 3.54, "guardados": 1.8}], "por_dia": [{"dia": "lunes", "posteos": 4, "alcance": 2054, "engagement": 5.47, "guardados": 10.8}, {"dia": "martes", "posteos": 2, "alcance": 1748, "engagement": 11.11, "guardados": 63.0}, {"dia": "miércoles", "posteos": 3, "alcance": 2196, "engagement": 7.96, "guardados": 29.0}, {"dia": "jueves", "posteos": 4, "alcance": 1646, "engagement": 6.07, "guardados": 21.5}, {"dia": "viernes", "posteos": 2, "alcance": 1636, "engagement": 8.41, "guardados": 30.5}, {"dia": "sábado", "posteos": 3, "alcance": 1136, "engagement": 7.13, "guardados": 15.0}, {"dia": "domingo", "posteos": 6, "alcance": 1275, "engagement": 7.09, "guardados": 14.0}], "por_franja": [{"franja": "mañana (6-12)", "posteos": 6, "alcance": 1263, "engagement": 5.46, "guardados": 13.2}, {"franja": "tarde (12-18)", "posteos": 10, "alcance": 1816, "engagement": 7.61, "guardados": 28.5}, {"franja": "noche (18-24)", "posteos": 8, "alcance": 1686, "engagement": 8.03, "guardados": 21.0}], "top": [{"id": "75809293027474021", "formato": "carrusel", "fecha": "2026-12-01", "dia": "martes", "hora": "12:30", "franja": "tarde (12-18)", "caption": "Los 5 módulos de SamurAI, explicados en 1 minuto.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1958, "vistas": 4150, "likes": 135, "comentarios": 11, "guardados": 69, "compartidos": 19, "interacciones": 234, "engagement": 11.95}, {"id": "62481483581880335", "formato": "carrusel", "fecha": "2026-11-01", "dia": "domingo", "hora": "19:30", "franja": "noche (18-24)", "caption": "Preguntas frecuentes sobre seguridad: tu contraseña queda en Mercado Libre.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 677, "vistas": 1204, "likes": 42, "comentarios": 4, "guardados": 26, "compartidos": 6, "interacciones": 78, "engagement": 11.52}, {"id": "76537306677205045", "formato": "carrusel", "fecha": "2026-11-21", "dia": "sábado", "hora": "13:15", "franja": "tarde (12-18)", "caption": "5 costos que tu planilla no está sumando (Flex, devoluciones, IIBB…).", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1163, "vistas": 1958, "likes": 78, "comentarios": 6, "guardados": 35, "compartidos": 11, "interacciones": 130, "engagement": 11.18}, {"id": "64827370159961605", "formato": "carrusel", "fecha": "2026-11-12", "dia": "jueves", "hora": "12:00", "franja": "tarde (12-18)", "caption": "Promociones: cuándo te convienen y cuándo te comen el margen.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 2298, "vistas": 4977, "likes": 154, "comentarios": 13, "guardados": 67, "compartidos": 22, "interacciones": 256, "engagement": 11.14}, {"id": "47865776789456335", "formato": "carrusel", "fecha": "2026-12-01", "dia": "martes", "hora": "19:00", "franja": "noche (18-24)", "caption": "Checklist para no quedarte sin stock en Full.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1538, "vistas": 2500, "likes": 77, "comentarios": 9, "guardados": 57, "compartidos": 15, "interacciones": 158, "engagement": 10.27}], "peores": [{"id": "78976690579577754", "formato": "foto", "fecha": "2026-12-03", "dia": "jueves", "hora": "13:15", "franja": "tarde (12-18)", "caption": "Partner certificado Gold de Mercado Libre.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 959, "vistas": 1978, "likes": 24, "comentarios": 1, "guardados": 2, "compartidos": 1, "interacciones": 28, "engagement": 2.92}, {"id": "34073295595020756", "formato": "foto", "fecha": "2026-11-21", "dia": "sábado", "hora": "09:30", "franja": "mañana (6-12)", "caption": "Finalistas de los Premios ITBA ILAN 2026.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 662, "vistas": 1115, "likes": 19, "comentarios": 1, "guardados": 1, "compartidos": 1, "interacciones": 22, "engagement": 3.32}, {"id": "78056966345783611", "formato": "foto", "fecha": "2026-11-15", "dia": "domingo", "hora": "10:00", "franja": "mañana (6-12)", "caption": "Agendá una demo de 30 minutos con un fundador.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 530, "vistas": 851, "likes": 15, "comentarios": 1, "guardados": 1, "compartidos": 1, "interacciones": 18, "engagement": 3.4}], "recientes": [{"id": "78976690579577754", "formato": "foto", "fecha": "2026-12-03", "dia": "jueves", "hora": "13:15", "franja": "tarde (12-18)", "caption": "Partner certificado Gold de Mercado Libre.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 959, "vistas": 1978, "likes": 24, "comentarios": 1, "guardados": 2, "compartidos": 1, "interacciones": 28, "engagement": 2.92}, {"id": "47865776789456335", "formato": "carrusel", "fecha": "2026-12-01", "dia": "martes", "hora": "19:00", "franja": "noche (18-24)", "caption": "Checklist para no quedarte sin stock en Full.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1538, "vistas": 2500, "likes": 77, "comentarios": 9, "guardados": 57, "compartidos": 15, "interacciones": 158, "engagement": 10.27}, {"id": "75809293027474021", "formato": "carrusel", "fecha": "2026-12-01", "dia": "martes", "hora": "12:30", "franja": "tarde (12-18)", "caption": "Los 5 módulos de SamurAI, explicados en 1 minuto.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1958, "vistas": 4150, "likes": 135, "comentarios": 11, "guardados": 69, "compartidos": 19, "interacciones": 234, "engagement": 11.95}, {"id": "13897235775780163", "formato": "foto", "fecha": "2026-11-30", "dia": "lunes", "hora": "10:30", "franja": "mañana (6-12)", "caption": "+25 clientes en más de 6 países.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 668, "vistas": 1340, "likes": 21, "comentarios": 1, "guardados": 2, "compartidos": 1, "interacciones": 25, "engagement": 3.74}, {"id": "59500064485802695", "formato": "reel", "fecha": "2026-11-29", "dia": "domingo", "hora": "10:00", "franja": "mañana (6-12)", "caption": "Qué hace la Central de Promociones mientras dormís.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 2144, "vistas": 4252, "likes": 91, "comentarios": 8, "guardados": 12, "compartidos": 25, "interacciones": 136, "engagement": 6.34}, {"id": "24622557766408115", "formato": "carrusel", "fecha": "2026-11-27", "dia": "viernes", "hora": "09:15", "franja": "mañana (6-12)", "caption": "Qué mira un agente de IA en tu cuenta todos los días.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1541, "vistas": 3327, "likes": 80, "comentarios": 9, "guardados": 51, "compartidos": 15, "interacciones": 155, "engagement": 10.06}, {"id": "54456916875175512", "formato": "reel", "fecha": "2026-11-26", "dia": "jueves", "hora": "19:15", "franja": "noche (18-24)", "caption": "De sellers, para sellers: cómo nació SamurAI.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 2565, "vistas": 4740, "likes": 110, "comentarios": 10, "guardados": 15, "compartidos": 30, "interacciones": 165, "engagement": 6.43}, {"id": "38123509645762954", "formato": "foto", "fecha": "2026-11-26", "dia": "jueves", "hora": "12:30", "franja": "tarde (12-18)", "caption": "Te devolvemos el control.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 764, "vistas": 1562, "likes": 25, "comentarios": 1, "guardados": 2, "compartidos": 1, "interacciones": 29, "engagement": 3.8}, {"id": "31903278116763694", "formato": "reel", "fecha": "2026-11-22", "dia": "domingo", "hora": "09:00", "franja": "mañana (6-12)", "caption": "Responder preguntas en menos de 5 minutos, todos los días.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 2033, "vistas": 4364, "likes": 76, "comentarios": 8, "guardados": 12, "compartidos": 24, "interacciones": 120, "engagement": 5.9}, {"id": "76537306677205045", "formato": "carrusel", "fecha": "2026-11-21", "dia": "sábado", "hora": "13:15", "franja": "tarde (12-18)", "caption": "5 costos que tu planilla no está sumando (Flex, devoluciones, IIBB…).", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1163, "vistas": 1958, "likes": 78, "comentarios": 6, "guardados": 35, "compartidos": 11, "interacciones": 130, "engagement": 11.18}, {"id": "34073295595020756", "formato": "foto", "fecha": "2026-11-21", "dia": "sábado", "hora": "09:30", "franja": "mañana (6-12)", "caption": "Finalistas de los Premios ITBA ILAN 2026.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 662, "vistas": 1115, "likes": 19, "comentarios": 1, "guardados": 1, "compartidos": 1, "interacciones": 22, "engagement": 3.32}, {"id": "62701323595409425", "formato": "reel", "fecha": "2026-11-20", "dia": "viernes", "hora": "13:30", "franja": "tarde (12-18)", "caption": "Facturar no es ganar. Mirá cuánto te queda de verdad en cada venta.", "link": "https://www.instagram.com/samurai.latam/", "imagen": null, "alcance": 1732, "vistas": 3232, "likes": 81, "comentarios": 6, "guardados": 10, "compartidos": 20, "interacciones": 117, "engagement": 6.76}], "plan": {"inicio": "2026-12-11", "generado": "2026-12-11", "semana": [{"fecha": "2026-12-11", "dia": "viernes", "hora": "12:30", "formato": "reel", "tema": "Analytics", "titulo": "Facturar no es ganar", "objetivo": "alcance", "gancho": "Texto sobre el video, palabra por palabra: «Facturás bien. ¿Y cuánto te queda?»", "desarrollo": ["0-3 s · Seller frente a la notebook con sus ventas de Mercado Libre. Texto: Facturar no es ganar.", "3-7 s · Texto: Un importador de marca propia sumó Flex, devoluciones e IIBB a cada venta.", "7-11 s · Texto grande: 35 de 400 publicaciones perdían plata. (resaltado en «perdían plata»)", "11-15 s · Grabación de pantalla de Samu Analytics con la rentabilidad por publicación (datos de ejemplo o anonimizados).", "15-19 s · Placa final: SamurAI te avisa. Vos decidís. CTA: Agendá una demo de 30 minutos con un fundador."], "caption": "Facturar bien no significa ganar.\n\nUn importador de marca propia sumó a cada venta lo que su planilla no veía: Flex, devoluciones e IIBB. Resultado: 35 de sus 400 publicaciones perdían plata.\n\nSamu Analytics te muestra cuánto te queda de verdad en cada venta, con tu costo adentro.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.", "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#ecommerce", "#rentabilidad", "#SamurAI"], "visual": "Gráficos sobre el video, palabra por palabra con leve zoom (4 a 7 s por placa). Texto blanco sobre video oscuro. Un solo resaltado Lila #B4B0E8 detrás de «perdían plata». Chip «SAMU ANALYTICS» en #6EDC9A. Placa final en Índigo Tinta #3D3A8A con el logo y el CTA.", "por_que": "Los reels son el formato que más alcance trae, y un caso con números reales demuestra en vez de prometer."}, {"fecha": "2026-12-14", "dia": "lunes", "hora": "12:30", "formato": "carrusel", "tema": "Marca", "titulo": "Nació de una cuenta que se enteraba tarde", "objetivo": "comunidad", "gancho": "Portada: Nació de una cuenta que se enteraba tarde.", "desarrollo": ["Slide 1 · Nació de una cuenta que se enteraba tarde. (sello Partner Gold arriba a la derecha)", "Slide 2 · Agustín lo vio en el negocio familiar: una cuenta que facturaba bien, pero siempre se enteraba tarde.", "Slide 3 · Dylan venía de escalar ventas enterprise.", "Slide 4 · En 2025 fundaron SamurAI. Hace 5 años que estamos adentro de Mercado Libre.", "Slide 5 · Por eso no hablamos de IA mágica. Hablamos de margen, stock y reputación.", "Slide 6 · Hoy: +25 clientes, más de 6 países y más de 10.000 acciones automáticas.", "Slide 7 · La demo la hacés con uno de ellos. 30 minutos. Tocá el link de mi perfil."], "caption": "No hicimos SamurAI mirando Mercado Libre desde afuera.\n\nAgustín lo vivió en el negocio familiar: una cuenta que facturaba bien, pero siempre se enteraba tarde. Dylan venía de escalar ventas enterprise. En 2025 lo resolvieron juntos.\n\nDe sellers, para sellers.\n\n→ La demo la hacés con uno de ellos. 30 minutos. Link en el perfil.", "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#ecommerce", "#emprendedores", "#SamurAI"], "visual": "Portada en Índigo Tinta #3D3A8A, título en Dela Gothic One blanco con resaltado Lila detrás de «se enteraba tarde». Slides interiores en Papel #F8F8FA con texto Noche #111219. Fotos reales de Agustín y Dylan en las slides 2 y 3 con placa de nombre. Sin degradés ni sombras.", "por_que": "Los carruseles tienen el engagement más alto de la cuenta (cerca del 11%). Mostrar a los fundadores refuerza el CTA: la demo es con ellos."}, {"fecha": "2026-12-15", "dia": "martes", "hora": "12:30", "formato": "carrusel", "tema": "Ops", "titulo": "Que el stock en Full no se corte en diciembre", "objetivo": "guardados", "gancho": "Portada: En diciembre el stock se corta justo cuando más vendés.", "desarrollo": ["Slide 1 · En diciembre el stock se corta justo cuando más vendés.", "Slide 2 · El problema: vendés más rápido de lo que reponés, y te enterás cuando la publicación ya está pausada.", "Slide 3 · Mirá la velocidad de venta de los últimos días, no la del mes pasado.", "Slide 4 · Calculá tus días de stock: unidades en Full ÷ ventas por día.", "Slide 5 · Restale lo que tarda tu envío en entrar a Full. Si llega tarde, ya estás sin stock.", "Slide 6 · Tampoco mandes de más: el almacenamiento en Full también cuesta.", "Slide 7 · Así te avisa Samu Ops: «La hidrolavadora se queda sin stock en Full en 6 días.»", "Slide 8 · Agendá una demo de 30 minutos con un fundador. Tocá el link de mi perfil."], "caption": "Diciembre es cuando más vendés y cuando más duele quedarte sin stock.\n\nGuardá este carrusel: son 4 cuentas simples para saber cuándo reponer en Full, antes de que la publicación se pause.\n\nY si no querés hacer la cuenta todos los días, Samu Ops te avisa antes de que pase.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.", "hashtags": ["#MercadoLibre", "#MercadoLibreFull", "#SellersMercadoLibre", "#stock", "#SamurAI"], "visual": "Fondo Papel #F8F8FA, títulos en Dela Gothic One Noche. La fórmula de la slide 4 en una tarjeta con radio grande y borde Lila #B4B0E8. La slide 7 reproduce la tarjeta de alerta del manual («Así te avisa»). Chip «SAMU OPS» en #6CC3FA. Resaltado Lila solo en «sin stock» de la portada.", "por_que": "El martes es el día con mejor engagement y los carruseles útiles son los que más se guardan. Es justo la época del año en que más importa."}, {"fecha": "2026-12-16", "dia": "miércoles", "hora": "13:00", "formato": "reel", "tema": "Chat", "titulo": "De una hora a 5 minutos", "objetivo": "alcance", "gancho": "Notificación en pantalla: «¿Tienen stock en negro?» y un reloj que corre.", "desarrollo": ["0-3 s · Celular con una pregunta nueva de Mercado Libre: «¿Tienen stock en negro?»", "3-6 s · Texto: Antes: una hora para responder.", "6-10 s · Texto grande: Ahora: el 80% de las preguntas, en menos de 5 minutos. (resaltado en «menos de 5 minutos»)", "10-14 s · Grabación de la bandeja de Samu Chat con preventa y posventa en un solo lugar.", "14-18 s · Placa final: Una cadena de retail de hogar ya lo hace. Agendá una demo de 30 minutos con un fundador."], "caption": "En diciembre, una pregunta sin responder es una venta que se va a otro.\n\nUna cadena de retail de hogar tardaba una hora en contestar. Hoy responde el 80% de las preguntas en menos de 5 minutos.\n\nSamu Chat junta preventa, posventa y reclamos en una sola bandeja. Vos definís cómo se responde.\n\n→ Agendá una demo de 30 minutos con un fundador. Link en el perfil.", "hashtags": ["#MercadoLibre", "#SellersMercadoLibre", "#atencionalcliente", "#ecommerce", "#SamurAI"], "visual": "Gráficos sobre el video, palabra por palabra. Texto blanco sobre video oscuro, Tinta #3D3A8A sobre video claro. Resaltado Lila detrás de «menos de 5 minutos». Chip «SAMU CHAT» en #B9A6FF. Placa final en Noche #111219 con CTA.", "por_que": "Mitad de semana al mediodía es una buena franja de alcance, y el caso tiene un antes y un después muy fácil de entender."}, {"fecha": "2026-12-17", "dia": "jueves", "hora": "10:00", "formato": "historia", "tema": "Boost", "titulo": "¿Revisás las promociones todos los días?", "objetivo": "comunidad", "gancho": "Fondo Noche: «Pregunta rápida para sellers.»", "desarrollo": ["Pantalla 1 · Pregunta rápida para sellers. (sello Partner Gold arriba a la derecha)", "Pantalla 2 · Sticker de encuesta: ¿Revisás las promociones de Mercado Libre todos los días? Sí / Cuando puedo.", "Pantalla 3 · La Central de Promociones de Samu Boost las revisa todos los días con tus reglas de margen: se postula a las que convienen y te explica por qué descarta las otras.", "Pantalla 4 · Un importador de electro y hogar vendió 11% más en noviembre que en octubre, con 40 promociones.", "Pantalla 5 · Sticker de link: Agendá tu demo."], "caption": "(Historia: no lleva caption)", "hashtags": [], "visual": "Pantallas en Noche #111219 e Índigo Tinta #3D3A8A, texto blanco. Chip «SAMU BOOST» en #F5CE4A en la pantalla 3. Un solo resaltado: «11% más» con bloque Lila. El CTA siempre abajo.", "por_que": "Las encuestas suben la interacción y le dicen al algoritmo que muestre más tus próximos posteos. Además te dan un dato de tu público."}]}, "diario": {"resumen": "La cuenta suma unos 26 seguidores por semana. Los carruseles son lo que mejor funciona: casi 11% de engagement, contra 6,6% de los reels. Hace más de 7 días que no hay un posteo nuevo, así que conviene volver hoy.", "aprendizajes": ["Los carruseles tienen 10,7% de engagement y unas 49 guardadas por posteo, casi 4 veces más que los reels: la gente los guarda para consultarlos.", "Los reels llegan a más personas (unas 2.300 por reel contra 1.500 de los carruseles): usalos para que te conozcan sellers nuevos.", "Las fotos sueltas rinden poco (3,5% de engagement y menos de 800 de alcance): mejor convertir esos mensajes en carruseles."], "alerta": "Hace más de 7 días que no hay posteos nuevos. El reel «Facturar no es ganar» está listo para salir hoy a las 12:30.", "ideas": [{"titulo": "ACOS de 14% a 8%", "formato": "reel", "gancho": "«Bajamos el ACOS de 14% a 8% en dos meses. Sin dejar de vender.»", "por_que": "Es el caso con el número más fuerte de Samu Boost y la publicidad en Mercado Ads es un dolor que tiene cualquier seller mediano."}, {"titulo": "Cómo encontrar envíos mal cobrados", "formato": "carrusel", "gancho": "Portada: 60 envíos mal cobrados. $450.000 recuperados en un mes.", "por_que": "Mezcla un caso real con algo práctico para guardar, que es lo que mejor funciona en la cuenta."}, {"titulo": "Testimonio: de 5 herramientas a 1", "formato": "reel", "gancho": "Placa de nombre de Petenatti Hogar: «Dejamos de pagar un bot de preventa de USD 450 por mes.»", "por_que": "Un cliente real hablando a cámara genera más confianza que cualquier promesa, que es lo que pide el manual."}, {"titulo": "Preguntale a Claude por tu cuenta", "formato": "reel", "gancho": "Grabación de pantalla: «¿Qué publicaciones me hicieron perder plata esta semana?» y la respuesta con tus datos.", "por_que": "SamuMCP es un diferencial que casi nadie conoce y se entiende solo con verlo funcionar."}, {"titulo": "Checklist de cierre de año para sellers", "formato": "carrusel", "gancho": "Portada: Antes de cerrar el año, mirá estas 5 cosas.", "por_que": "Para publicarlo a fines de diciembre: margen real del año, stock para enero, promociones activas, reputación y publicidad."}]}};</script>
+
+<header>
+  <div class="envoltura fila">
+    <div>
+      <div class="logo">Samur<b>AI</b></div>
+      <h1>Panel de <span class="resaltado">Instagram</span></h1>
+    </div>
+    <div class="meta"><span class="sello">PARTNER CERTIFICADO · GOLD</span><br>@<b id="cuenta"></b><br>Actualizado: <b id="generado"></b></div>
+  </div>
+</header>
+<div class="demo" id="demo" hidden><div class="envoltura">Modo demo: las estadísticas son de EJEMPLO. Cuando conectes el token de Instagram vas a ver tus datos reales.</div></div>
+
+<main class="envoltura">
+  <section>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section>
+    <h2>Hoy</h2>
+    <div class="informe">
+      <div class="caja">
+        <p class="resumen" id="resumen"></p>
+        <ul class="aprend" id="aprendizajes"></ul>
+        <div class="alerta" id="alerta" hidden></div>
+      </div>
+      <div class="hoy" id="hoyToca"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>La <span class="resaltado">semana</span></h2>
+    <p class="sub" id="semanaSub"></p>
+    <div class="semana" id="semana"></div>
+  </section>
+
+  <section>
+    <h2>Ideas nuevas</h2>
+    <div class="ideas" id="ideas"></div>
+  </section>
+
+  <section>
+    <h2>Números</h2>
+    <div class="graficos">
+      <div class="caja"><h3>Alcance por día (últimos 30)</h3><div id="gAlcance"></div></div>
+      <div class="caja"><h3>Seguidores</h3><div id="gSeguidores"></div></div>
+    </div>
+    <div class="graficos" style="margin-top:20px; grid-template-columns: 1fr 1fr 1fr;">
+      <div class="caja"><h3>Engagement por formato</h3><div id="gFormato"></div></div>
+      <div class="caja"><h3>Engagement por día</h3><div id="gDia"></div></div>
+      <div class="caja"><h3>Engagement por horario</h3><div id="gFranja"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que mejor funcionó</h2>
+    <div class="tabla"><table id="top"></table></div>
+  </section>
+</main>
+
+<footer class="envoltura">Engagement = interacciones ÷ alcance. Datos de la API de Instagram · Ideas y posteos generados con Claude.</footer>
+
+<script>
+const D = window.DATOS;
+const $ = id => document.getElementById(id);
+const fmt = n => (n ?? 0).toLocaleString("es-AR");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TEMAS = D.temas || {};
+const textoSobre = hex => { const n = parseInt((hex || "#000").slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? "var(--noche)" : "#fff"; };
+const fechaCorta = f => { const [a, m, d] = f.split("-"); return `${d}/${m}`; };
+
+$("cuenta").textContent = D.cuenta;
+$("generado").textContent = D.generado;
+$("demo").hidden = !D.demo;
+
+// KPIs
+const k = D.kpis;
+const delta = k.seguidores_7d;
+$("kpis").innerHTML = [
+  ["Seguidores", fmt(k.seguidores), `<span class="${delta >= 0 ? "sube" : "baja"}">${delta >= 0 ? "+" : ""}${fmt(delta)} en 7 días</span>`],
+  ["Alcance 7 días", fmt(k.alcance_7d), "personas únicas por día, sumadas"],
+  ["Interacciones 7 días", fmt(k.interacciones_7d), "likes, comentarios, guardados y compartidos"],
+  ["Engagement promedio", `${String(k.engagement_prom).replace(".", ",")}%`, `de tus últimos ${D.recientes.length >= 12 ? "posteos" : D.recientes.length + " posteos"}`],
+].map(([e, n, d]) => `<div class="kpi"><div class="etq">${e}</div><div class="num">${n}</div><div class="delta">${d}</div></div>`).join("");
+
+// Informe
+const di = D.diario || {};
+$("resumen").textContent = di.resumen || "";
+$("aprendizajes").innerHTML = (di.aprendizajes || []).map(a => `<li>${esc(a)}</li>`).join("");
+if (di.alerta) { $("alerta").hidden = false; $("alerta").textContent = di.alerta; }
+
+const semana = (D.plan && D.plan.semana) || [];
+const hoy = semana.filter(p => p.fecha === D.hoy);
+const proximo = semana.find(p => p.fecha > D.hoy);
+$("hoyToca").innerHTML = hoy.length
+  ? `<div class="etq">Hoy toca publicar</div>` +
+    hoy.map(p => `<div class="num">${esc(p.titulo)}</div><div>${esc(p.formato)} · ${esc(p.hora)} h${p.tema ? " · " + esc(p.tema) : ""}</div><div class="nada">${esc(p.gancho)}</div>`).join("") +
+    `<a href="#p-${esc(hoy[0].fecha)}">Ver el posteo completo ↓</a>`
+  : `<div class="num">Hoy no hay posteo</div><div class="nada">${proximo ? `El próximo es el ${esc(proximo.dia)} ${fechaCorta(proximo.fecha)}: “${esc(proximo.titulo)}”.` : "Aprovechá para subir historias."}</div>`;
+
+// Semana
+if (semana.length) {
+  $("semanaSub").textContent = `${semana.length} posteos del ${fechaCorta(semana[0].fecha)} al ${fechaCorta(semana[semana.length - 1].fecha)}. Tocá “Ver posteo completo” para copiar el texto.`;
+}
+$("semana").innerHTML = semana.map((p, i) => {
+  const c1 = TEMAS[p.tema] || "#3D3A8A", c2 = textoSobre(c1);
+  const caption = (p.caption || "") + (p.hashtags && p.hashtags.length ? "\n\n" + p.hashtags.join(" ") : "");
+  return `<article class="post ${p.fecha === D.hoy ? "hoy-marca" : ""}" id="p-${esc(p.fecha)}">
+    <div class="cab" style="background:${c1};color:${c2}">
+      <div class="cuando">${esc(p.dia)} ${fechaCorta(p.fecha)} · ${esc(p.hora)} h</div>
+      <h3>${esc(p.titulo)}</h3>
+    </div>
+    <div class="cuerpo">
+      <div class="chips"><span class="chip">${esc(p.formato)}</span>${p.tema ? `<span class="chip">${esc(p.tema)}</span>` : ""}<span class="chip">${esc(p.objetivo)}</span></div>
+      <div class="gancho">${esc(p.gancho)}</div>
+      <details>
+        <summary>Ver posteo completo</summary>
+        <div class="bloque"><div class="etq">Desarrollo</div><ol>${(p.desarrollo || []).map(x => `<li>${esc(x)}</li>`).join("")}</ol></div>
+        <div class="bloque"><div class="etq">Caption + hashtags</div><div class="caption" id="cap-${i}">${esc(caption)}</div>
+          <button class="copiar" data-i="${i}">Copiar texto</button></div>
+        <div class="bloque"><div class="etq">Diseño</div>${esc(p.visual)}</div>
+        <div class="bloque"><div class="etq">Por qué</div>${esc(p.por_que)}</div>
+      </details>
+    </div>
+  </article>`;
+}).join("");
+document.querySelectorAll("button.copiar").forEach(b => b.addEventListener("click", async () => {
+  const txt = $("cap-" + b.dataset.i).textContent;
+  try { await navigator.clipboard.writeText(txt); b.textContent = "¡Copiado!"; }
+  catch (e) { const r = document.createRange(); r.selectNodeContents($("cap-" + b.dataset.i)); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = "Seleccionado: Cmd+C"; }
+  setTimeout(() => b.textContent = "Copiar texto", 2000);
+}));
+
+// Ideas
+$("ideas").innerHTML = (di.ideas || []).map(x => `<div class="idea"><span class="chip">${esc(x.formato)}</span><h3>${esc(x.titulo)}</h3><div class="gancho">${esc(x.gancho)}</div><div class="por">${esc(x.por_que)}</div></div>`).join("");
+
+// Gráficos (SVG simple, sin librerías)
+function linea(el, puntos, color, W = 640) {
+  if (!puntos.length) { el.innerHTML = '<p class="sub">Todavía no hay datos. Se completa día a día.</p>'; return; }
+  const H = 220, p = { l: 48, r: 12, t: 12, b: 28 };
+  const vals = puntos.map(d => d.v), max = Math.max(...vals), min = Math.min(...vals);
+  const lo = min === max ? 0 : min - (max - min) * .1, hi = max + (max - min) * .1 || 1;
+  const x = i => p.l + (W - p.l - p.r) * (puntos.length === 1 ? .5 : i / (puntos.length - 1));
+  const y = v => H - p.b - (H - p.t - p.b) * ((v - lo) / (hi - lo || 1));
+  const camino = puntos.map((d, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(d.v).toFixed(1)}`).join("");
+  const ticks = [lo, (lo + hi) / 2, hi].map(v => `<line x1="${p.l}" x2="${W - p.r}" y1="${y(v)}" y2="${y(v)}" stroke="#e5e5e5"/><text x="${p.l - 6}" y="${y(v) + 4}" font-size="11" text-anchor="end" fill="#6b6b6b">${fmt(Math.round(v))}</text>`).join("");
+  const etq = puntos.map((d, i) => (i % Math.ceil(puntos.length / 6) === 0 || i === puntos.length - 1) ? `<text x="${x(i)}" y="${H - 8}" font-size="11" text-anchor="middle" fill="#6b6b6b">${d.e}</text>` : "").join("");
+  const pts = puntos.map((d, i) => `<circle cx="${x(i)}" cy="${y(d.v)}" r="7" fill="transparent"><title>${d.e}: ${fmt(d.v)}</title></circle>`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img">${ticks}<path d="${camino}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>${etq}${pts}</svg>`;
+}
+function barras(el, filas, campoEtq) {
+  if (!filas.length) { el.innerHTML = '<p class="sub">Sin datos todavía.</p>'; return; }
+  const max = Math.max(...filas.map(f => f.engagement)) || 1;
+  const mejor = filas.reduce((a, b) => b.engagement > a.engagement ? b : a);
+  el.innerHTML = filas.map(f => `<div style="display:grid;grid-template-columns:96px 1fr 52px;gap:8px;align-items:center;margin:6px 0;font-size:13px">
+    <span>${esc(String(f[campoEtq]).replace(/ \(.*\)/, ""))}</span>
+    <span style="height:16px;border-radius:999px;background:${f === mejor ? "var(--tinta)" : "var(--lila)"};width:${(f.engagement / max * 100).toFixed(1)}%"></span>
+    <span style="text-align:right;font-variant-numeric:tabular-nums">${String(f.engagement).replace(".", ",")}%</span></div>`).join("") +
+    `<p class="sub" style="margin:10px 0 0;font-size:12px">Barra índigo = la mejor. Entre ${fmt(filas.reduce((a, f) => a + f.posteos, 0))} posteos.</p>`;
+}
+linea($("gAlcance"), D.serie.map(s => ({ e: fechaCorta(s.fecha), v: s.alcance || 0 })), "var(--tinta)");
+linea($("gSeguidores"), D.serie.filter(s => s.seguidores != null).map(s => ({ e: fechaCorta(s.fecha), v: s.seguidores })), "var(--noche)", 340);
+barras($("gFormato"), D.por_formato, "formato");
+barras($("gDia"), D.por_dia, "dia");
+barras($("gFranja"), D.por_franja, "franja");
+
+// Top
+$("top").innerHTML = `<tr><th>Posteo</th><th>Formato</th><th>Cuándo</th><th class="n">Alcance</th><th class="n">Guardados</th><th class="n">Engagement</th></tr>` +
+  D.top.map(p => `<tr><td>${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.caption.slice(0, 90) || "(sin texto)")}</a>` : esc(p.caption.slice(0, 90))}</td><td>${esc(p.formato)}</td><td>${esc(p.dia)} ${fechaCorta(p.fecha)} · ${esc(p.hora)}</td><td class="n">${fmt(p.alcance)}</td><td class="n">${fmt(p.guardados)}</td><td class="n">${String(p.engagement).replace(".", ",")}%</td></tr>`).join("");
+</script>
+</body>
+</html>

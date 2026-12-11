@@ -1,0 +1,6 @@
+.env
+nuevo_token.txt
+__pycache__/
+*.pyc
+.DS_Store
+data/plan_demo.json

@@ -1,0 +1,67 @@
+name: SamurAI diario
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # todos los días a las 8:00 de Argentina
+  workflow_dispatch:        # botón "Run workflow" para correrlo a mano
+    inputs:
+      rehacer_plan:
+        description: "Rehacer el plan de la semana"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samurai-diario
+  cancel-in-progress: false
+
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Traer estadísticas y generar contenido
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then
+            echo "Todavía no hay IG_TOKEN: corro en modo demo."
+            python main.py --demo
+          elif [ "${{ inputs.rehacer_plan }}" = "true" ]; then
+            python main.py --plan
+          else
+            python main.py
+          fi
+
+      - name: Guardar el panel y los datos
+        run: |
+          git config user.name "samurai-bot"
+          git config user.email "samurai-bot@users.noreply.github.com"
+          git add docs data
+          git diff --cached --quiet || git commit -m "Panel $(date +%F)"
+          git push
+
+      # Opcional: renueva el token de Instagram los domingos para que no venza.
+      # Necesita el secret GH_PAT (ver README). Si no está, este paso no hace nada.
+      - name: Renovar token de Instagram (domingos)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ] || [ -z "$IG_TOKEN" ] || [ "$(date +%u)" != "7" ]; then exit 0; fi
+          python -m src.renovar_token > nuevo_token.txt && gh secret set IG_TOKEN < nuevo_token.txt
+          rm -f nuevo_token.txt

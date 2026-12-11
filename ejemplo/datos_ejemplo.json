@@ -1,0 +1,781 @@
+{
+ "perfil": {
+  "username": "samurai.latam",
+  "name": "SamurAI",
+  "followers_count": 1075,
+  "follows_count": 204,
+  "media_count": 41
+ },
+ "posteos": [
+  {
+   "id": "62701323595409425",
+   "caption": "Facturar no es ganar. Mirá cuánto te queda de verdad en cada venta.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-20T16:30:00+0000",
+   "insights": {
+    "reach": 1732,
+    "views": 3232,
+    "likes": 81,
+    "comments": 6,
+    "saved": 10,
+    "shares": 20,
+    "total_interactions": 117
+   }
+  },
+  {
+   "id": "71179664014601934",
+   "caption": "35 de 400 publicaciones perdían plata. Nadie se había dado cuenta.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-08T22:15:00+0000",
+   "insights": {
+    "reach": 1380,
+    "views": 1997,
+    "likes": 53,
+    "comments": 5,
+    "saved": 8,
+    "shares": 16,
+    "total_interactions": 82
+   }
+  },
+  {
+   "id": "94385411081503951",
+   "caption": "Así te avisa SamurAI antes de que se corte el stock en Full.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-04T22:30:00+0000",
+   "insights": {
+    "reach": 3072,
+    "views": 5275,
+    "likes": 151,
+    "comments": 12,
+    "saved": 18,
+    "shares": 36,
+    "total_interactions": 217
+   }
+  },
+  {
+   "id": "54456916875175512",
+   "caption": "De sellers, para sellers: cómo nació SamurAI.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-26T22:15:00+0000",
+   "insights": {
+    "reach": 2565,
+    "views": 4740,
+    "likes": 110,
+    "comments": 10,
+    "saved": 15,
+    "shares": 30,
+    "total_interactions": 165
+   }
+  },
+  {
+   "id": "18589434504769731",
+   "caption": "ACOS de 14% a 8% en dos meses. Te contamos cómo.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-10-28T22:15:00+0000",
+   "insights": {
+    "reach": 1783,
+    "views": 3379,
+    "likes": 81,
+    "comments": 7,
+    "saved": 10,
+    "shares": 21,
+    "total_interactions": 119
+   }
+  },
+  {
+   "id": "53200977344440664",
+   "caption": "SamurAI te avisa. Vos decidís.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-09T16:15:00+0000",
+   "insights": {
+    "reach": 2787,
+    "views": 4455,
+    "likes": 136,
+    "comments": 11,
+    "saved": 16,
+    "shares": 33,
+    "total_interactions": 196
+   }
+  },
+  {
+   "id": "59500064485802695",
+   "caption": "Qué hace la Central de Promociones mientras dormís.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-29T13:00:00+0000",
+   "insights": {
+    "reach": 2144,
+    "views": 4252,
+    "likes": 91,
+    "comments": 8,
+    "saved": 12,
+    "shares": 25,
+    "total_interactions": 136
+   }
+  },
+  {
+   "id": "31903278116763694",
+   "caption": "Responder preguntas en menos de 5 minutos, todos los días.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-22T12:00:00+0000",
+   "insights": {
+    "reach": 2033,
+    "views": 4364,
+    "likes": 76,
+    "comments": 8,
+    "saved": 12,
+    "shares": 24,
+    "total_interactions": 120
+   }
+  },
+  {
+   "id": "59016796649472460",
+   "caption": "Un día en la cuenta de un importador.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-14T22:30:00+0000",
+   "insights": {
+    "reach": 1583,
+    "views": 3096,
+    "likes": 76,
+    "comments": 6,
+    "saved": 9,
+    "shares": 18,
+    "total_interactions": 109
+   }
+  },
+  {
+   "id": "19367485438877978",
+   "caption": "60 envíos mal cobrados. $450.000 recuperados.",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-02T16:00:00+0000",
+   "insights": {
+    "reach": 3735,
+    "views": 5410,
+    "likes": 183,
+    "comments": 14,
+    "saved": 22,
+    "shares": 44,
+    "total_interactions": 263
+   }
+  },
+  {
+   "id": "76537306677205045",
+   "caption": "5 costos que tu planilla no está sumando (Flex, devoluciones, IIBB…).",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-21T16:15:00+0000",
+   "insights": {
+    "reach": 1163,
+    "views": 1958,
+    "likes": 78,
+    "comments": 6,
+    "saved": 35,
+    "shares": 11,
+    "total_interactions": 130
+   }
+  },
+  {
+   "id": "81554158894088880",
+   "caption": "Cómo leer tu margen real en Mercado Libre.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-01T22:00:00+0000",
+   "insights": {
+    "reach": 887,
+    "views": 1298,
+    "likes": 46,
+    "comments": 5,
+    "saved": 25,
+    "shares": 8,
+    "total_interactions": 84
+   }
+  },
+  {
+   "id": "64827370159961605",
+   "caption": "Promociones: cuándo te convienen y cuándo te comen el margen.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-12T15:00:00+0000",
+   "insights": {
+    "reach": 2298,
+    "views": 4977,
+    "likes": 154,
+    "comments": 13,
+    "saved": 67,
+    "shares": 22,
+    "total_interactions": 256
+   }
+  },
+  {
+   "id": "47865776789456335",
+   "caption": "Checklist para no quedarte sin stock en Full.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-12-01T22:00:00+0000",
+   "insights": {
+    "reach": 1538,
+    "views": 2500,
+    "likes": 77,
+    "comments": 9,
+    "saved": 57,
+    "shares": 15,
+    "total_interactions": 158
+   }
+  },
+  {
+   "id": "75809293027474021",
+   "caption": "Los 5 módulos de SamurAI, explicados en 1 minuto.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-12-01T15:30:00+0000",
+   "insights": {
+    "reach": 1958,
+    "views": 4150,
+    "likes": 135,
+    "comments": 11,
+    "saved": 69,
+    "shares": 19,
+    "total_interactions": 234
+   }
+  },
+  {
+   "id": "37469726329305384",
+   "caption": "Mercado Ads: qué pausar primero.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-10-28T16:15:00+0000",
+   "insights": {
+    "reach": 1732,
+    "views": 2518,
+    "likes": 90,
+    "comments": 10,
+    "saved": 59,
+    "shares": 17,
+    "total_interactions": 176
+   }
+  },
+  {
+   "id": "24622557766408115",
+   "caption": "Qué mira un agente de IA en tu cuenta todos los días.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-27T12:15:00+0000",
+   "insights": {
+    "reach": 1541,
+    "views": 3327,
+    "likes": 80,
+    "comments": 9,
+    "saved": 51,
+    "shares": 15,
+    "total_interactions": 155
+   }
+  },
+  {
+   "id": "62481483581880335",
+   "caption": "Preguntas frecuentes sobre seguridad: tu contraseña queda en Mercado Libre.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-01T22:30:00+0000",
+   "insights": {
+    "reach": 677,
+    "views": 1204,
+    "likes": 42,
+    "comments": 4,
+    "saved": 26,
+    "shares": 6,
+    "total_interactions": 78
+   }
+  },
+  {
+   "id": "78976690579577754",
+   "caption": "Partner certificado Gold de Mercado Libre.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-12-03T16:15:00+0000",
+   "insights": {
+    "reach": 959,
+    "views": 1978,
+    "likes": 24,
+    "comments": 1,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 28
+   }
+  },
+  {
+   "id": "13897235775780163",
+   "caption": "+25 clientes en más de 6 países.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-30T13:30:00+0000",
+   "insights": {
+    "reach": 668,
+    "views": 1340,
+    "likes": 21,
+    "comments": 1,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 25
+   }
+  },
+  {
+   "id": "34073295595020756",
+   "caption": "Finalistas de los Premios ITBA ILAN 2026.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-21T12:30:00+0000",
+   "insights": {
+    "reach": 662,
+    "views": 1115,
+    "likes": 19,
+    "comments": 1,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 22
+   }
+  },
+  {
+   "id": "38123509645762954",
+   "caption": "Te devolvemos el control.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-26T15:30:00+0000",
+   "insights": {
+    "reach": 764,
+    "views": 1562,
+    "likes": 25,
+    "comments": 1,
+    "saved": 2,
+    "shares": 1,
+    "total_interactions": 29
+   }
+  },
+  {
+   "id": "78056966345783611",
+   "caption": "Agendá una demo de 30 minutos con un fundador.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-15T13:00:00+0000",
+   "insights": {
+    "reach": 530,
+    "views": 851,
+    "likes": 15,
+    "comments": 1,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 18
+   }
+  },
+  {
+   "id": "21606768431449861",
+   "caption": "Usuarios ilimitados. Sin permanencia.",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/samurai.latam/",
+   "timestamp": "2026-11-02T16:30:00+0000",
+   "insights": {
+    "reach": 1028,
+    "views": 1620,
+    "likes": 35,
+    "comments": 2,
+    "saved": 3,
+    "shares": 2,
+    "total_interactions": 42
+   }
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-11-11",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 981
+   },
+   "cuenta": {
+    "reach": 1643,
+    "views": 3121,
+    "total_interactions": 98
+   }
+  },
+  {
+   "fecha": "2026-11-12",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 984
+   },
+   "cuenta": {
+    "reach": 1883,
+    "views": 3577,
+    "total_interactions": 145
+   }
+  },
+  {
+   "fecha": "2026-11-13",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 990
+   },
+   "cuenta": {
+    "reach": 702,
+    "views": 1333,
+    "total_interactions": 54
+   }
+  },
+  {
+   "fecha": "2026-11-14",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 992
+   },
+   "cuenta": {
+    "reach": 1078,
+    "views": 2048,
+    "total_interactions": 56
+   }
+  },
+  {
+   "fecha": "2026-11-15",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 997
+   },
+   "cuenta": {
+    "reach": 548,
+    "views": 1041,
+    "total_interactions": 33
+   }
+  },
+  {
+   "fecha": "2026-11-16",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1002
+   },
+   "cuenta": {
+    "reach": 1600,
+    "views": 3040,
+    "total_interactions": 102
+   }
+  },
+  {
+   "fecha": "2026-11-17",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1003
+   },
+   "cuenta": {
+    "reach": 1586,
+    "views": 3013,
+    "total_interactions": 109
+   }
+  },
+  {
+   "fecha": "2026-11-18",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1003
+   },
+   "cuenta": {
+    "reach": 2159,
+    "views": 4102,
+    "total_interactions": 170
+   }
+  },
+  {
+   "fecha": "2026-11-19",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1006
+   },
+   "cuenta": {
+    "reach": 1632,
+    "views": 3100,
+    "total_interactions": 117
+   }
+  },
+  {
+   "fecha": "2026-11-20",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1006
+   },
+   "cuenta": {
+    "reach": 1569,
+    "views": 2981,
+    "total_interactions": 86
+   }
+  },
+  {
+   "fecha": "2026-11-21",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1007
+   },
+   "cuenta": {
+    "reach": 476,
+    "views": 904,
+    "total_interactions": 32
+   }
+  },
+  {
+   "fecha": "2026-11-22",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1010
+   },
+   "cuenta": {
+    "reach": 1084,
+    "views": 2059,
+    "total_interactions": 58
+   }
+  },
+  {
+   "fecha": "2026-11-23",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1016
+   },
+   "cuenta": {
+    "reach": 1415,
+    "views": 2688,
+    "total_interactions": 90
+   }
+  },
+  {
+   "fecha": "2026-11-24",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1018
+   },
+   "cuenta": {
+    "reach": 1153,
+    "views": 2190,
+    "total_interactions": 76
+   }
+  },
+  {
+   "fecha": "2026-11-25",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1018
+   },
+   "cuenta": {
+    "reach": 932,
+    "views": 1770,
+    "total_interactions": 73
+   }
+  },
+  {
+   "fecha": "2026-11-26",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1023
+   },
+   "cuenta": {
+    "reach": 1070,
+    "views": 2033,
+    "total_interactions": 77
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1024
+   },
+   "cuenta": {
+    "reach": 1220,
+    "views": 2318,
+    "total_interactions": 92
+   }
+  },
+  {
+   "fecha": "2026-11-28",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1030
+   },
+   "cuenta": {
+    "reach": 1136,
+    "views": 2158,
+    "total_interactions": 57
+   }
+  },
+  {
+   "fecha": "2026-11-29",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1031
+   },
+   "cuenta": {
+    "reach": 683,
+    "views": 1297,
+    "total_interactions": 39
+   }
+  },
+  {
+   "fecha": "2026-11-30",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1035
+   },
+   "cuenta": {
+    "reach": 1091,
+    "views": 2072,
+    "total_interactions": 72
+   }
+  },
+  {
+   "fecha": "2026-12-01",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1041
+   },
+   "cuenta": {
+    "reach": 1114,
+    "views": 2116,
+    "total_interactions": 86
+   }
+  },
+  {
+   "fecha": "2026-12-02",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1043
+   },
+   "cuenta": {
+    "reach": 2310,
+    "views": 4389,
+    "total_interactions": 161
+   }
+  },
+  {
+   "fecha": "2026-12-03",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1049
+   },
+   "cuenta": {
+    "reach": 2320,
+    "views": 4408,
+    "total_interactions": 145
+   }
+  },
+  {
+   "fecha": "2026-12-04",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1053
+   },
+   "cuenta": {
+    "reach": 856,
+    "views": 1626,
+    "total_interactions": 46
+   }
+  },
+  {
+   "fecha": "2026-12-05",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1057
+   },
+   "cuenta": {
+    "reach": 469,
+    "views": 891,
+    "total_interactions": 29
+   }
+  },
+  {
+   "fecha": "2026-12-06",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1058
+   },
+   "cuenta": {
+    "reach": 929,
+    "views": 1765,
+    "total_interactions": 68
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1059
+   },
+   "cuenta": {
+    "reach": 906,
+    "views": 1721,
+    "total_interactions": 58
+   }
+  },
+  {
+   "fecha": "2026-12-08",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1064
+   },
+   "cuenta": {
+    "reach": 1097,
+    "views": 2084,
+    "total_interactions": 56
+   }
+  },
+  {
+   "fecha": "2026-12-09",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1069
+   },
+   "cuenta": {
+    "reach": 1718,
+    "views": 3264,
+    "total_interactions": 114
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "perfil": {
+    "username": "samurai.latam",
+    "followers_count": 1075
+   },
+   "cuenta": {
+    "reach": 2121,
+    "views": 4029,
+    "total_interactions": 162
+   }
+  }
+ ]
+}
