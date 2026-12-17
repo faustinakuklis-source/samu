@@ -131,7 +131,7 @@
   </section>
 
   <section>
-    <h2>La <span class="resaltado">semana</span></h2>
+    <h2>El <span class="resaltado">calendario</span></h2>
     <p class="sub" id="semanaSub"></p>
     <div class="semana" id="semana"></div>
   </section>
@@ -192,7 +192,9 @@ $("resumen").textContent = di.resumen || "";
 $("aprendizajes").innerHTML = (di.aprendizajes || []).map(a => `<li>${esc(a)}</li>`).join("");
 if (di.alerta) { $("alerta").hidden = false; $("alerta").textContent = di.alerta; }
 
-const semana = (D.plan && D.plan.semana) || [];
+const todos = (D.plan && D.plan.semana) || [];
+const pendientes = todos.filter(p => p.fecha >= D.hoy);
+const semana = pendientes.length ? pendientes : todos;  // los que ya salieron no se muestran
 const hoy = semana.filter(p => p.fecha === D.hoy);
 const proximo = semana.find(p => p.fecha > D.hoy);
 $("hoyToca").innerHTML = hoy.length
