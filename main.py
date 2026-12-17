@@ -51,13 +51,29 @@ def traer_datos_reales(ajustes, hoy, tz):
     return perfil, posteos, [h for h in historial if h]
 
 
+def fin_del_plan(plan):
+    """Último día que cubre el plan: el campo "fin" si lo tiene, si no, una semana."""
+    if plan.get("fin"):
+        return dt.date.fromisoformat(plan["fin"])
+    return dt.date.fromisoformat(plan["inicio"]) + dt.timedelta(days=6)
+
+
+def plan_fijo_vigente(hoy):
+    """Un plan armado a mano ("fijo": true) en data/plan_semana.json, si todavía no venció."""
+    plan = leer_json(DATA / "plan_semana.json")
+    if plan and plan.get("fijo") and hoy <= fin_del_plan(plan):
+        return plan
+    return None
+
+
 def inicio_del_plan(plan, hoy, dia_plan):
     """Devuelve desde qué fecha hay que armar un plan nuevo, o None si el actual sirve."""
     if not plan or not plan.get("semana"):
         return hoy
-    fin = dt.date.fromisoformat(plan["inicio"]) + dt.timedelta(days=6)
-    if hoy > fin:
+    if hoy > fin_del_plan(plan):
         return hoy
+    if plan.get("fijo"):  # plan armado a mano: no se toca hasta su fecha de fin
+        return None
     if DIAS[hoy.weekday()] == dia_plan:
         proximo = hoy + dt.timedelta(days=1)
         if plan["inicio"] < proximo.isoformat():
@@ -104,8 +120,11 @@ def main():
         from src.generador import generar_diario, generar_plan
         cliente = anthropic.Anthropic(api_key=clave)
         modelo = ajustes["modelo"]
-        plan_ruta = DATA / ("plan_demo.json" if args.demo else "plan_semana.json")
+        plan_ruta = DATA / "plan_semana.json"
         plan = leer_json(plan_ruta)
+        if args.demo and not plan_fijo_vigente(hoy):
+            plan_ruta = DATA / "plan_demo.json"
+            plan = leer_json(plan_ruta)
         inicio = hoy if args.plan else inicio_del_plan(plan, hoy, ajustes["dia_del_plan"])
         if inicio:
             print(f"Armando el plan de la semana desde {inicio}…")
@@ -116,6 +135,10 @@ def main():
         contenido = {"plan": plan, "diario": diario}
     elif args.demo:
         contenido = correr_demo_fechas(leer_json(RAIZ / "ejemplo" / "contenido_ejemplo.json"), hoy)
+        fijo = plan_fijo_vigente(hoy)
+        if fijo:
+            contenido["plan"] = fijo
+            contenido["diario"]["alerta"] = ""
     else:
         sys.exit("Falta ANTHROPIC_API_KEY para generar ideas y posteos.")
 
